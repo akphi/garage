@@ -1,0 +1,5 @@
+#!/bin/bash
+
+# Setting NODE_PATH allows the script to find the dependencies 
+# in the locally installed node_modules for garage project
+NODE_PATH=~/Developer/garage/node_modules node ~/Developer/garage/gitBranchD.js

@@ -1,0 +1,17 @@
+{
+  "name": "garage",
+  "type": "module",
+  "scripts": {
+    "git:branchD": "node gitBranchD.js"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "7.7.1",
+    "aws-msk-iam-sasl-signer-js": "1.0.1",
+    "axios": "1.10.0",
+    "chalk": "5.4.1",
+    "kafkajs": "^2.2.4",
+    "parse-prometheus-text-format": "1.1.1",
+    "yaml": "2.8.0",
+    "yargs": "17.7.2"
+  }
+}
